@@ -61,7 +61,7 @@ Atualmente, venho aprofundando meus conhecimentos no ecossistema de nuvem da **A
 
 - 🔭 **Atualmente trabalhando em:** Desenvolvimento de softwares de gestão estratégica e arquitetura de sistemas com agentes de IA.
 - 🌱 **Atualmente aprendendo:** Computação em Nuvem (AWS Certifications), LangGraph e otimização de fluxos RAG avançados.
-- 👯 **Buscando colaborar em:** Projetos open-source focados em IA generativa, automações ou APIs robustas em Python e Aplcações Web.
+- 👯 **Buscando colaborar em:** Projetos open-source focados em IA generativa, automações ou APIs robustas em Python e Aplicações Web.
 - 💬 **Pergunte-me sobre:** Backend com Django/FastAPI, conteinerização com Docker e como integrar LLMs na sua aplicação com LangChain.
 - 📫 **Como me encontrar:** Pelo [LinkedIn](https://linkedin.com/in/nikolas-simões-pires/) ou enviando um e-mail direto.
 
